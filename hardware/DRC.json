@@ -1,0 +1,31 @@
+{
+  "id": "req_349",
+  "type": "response",
+  "version": "v1",
+  "windowId": "b81a6f88-bdc5-4dcd-af36-b89693b242ba",
+  "createdAt": "2026-12-10T08:04:52.9949499Z",
+  "ok": true,
+  "result": {
+    "passed": true,
+    "violations": []
+  },
+  "context": {
+    "projectUuid": "8b3bd6dc7ff377a2d075840ca23a2a79cc5105881559947e03d1bd60e3a7401d",
+    "projectName": "WALL-E V1.2 R4.4",
+    "documentUuid": "919a3b74436c8237",
+    "documentType": "pcb",
+    "tabId": "919a3b74436c8237@8b3bd6dc7ff377a2d075840ca23a2a79cc5105881559947e03d1bd60e3a7401d",
+    "pageVisibility": "hidden"
+  },
+  "mutationContext": {
+    "projectUuid": "8b3bd6dc7ff377a2d075840ca23a2a79cc5105881559947e03d1bd60e3a7401d",
+    "projectName": "WALL-E V1.2 R4.4",
+    "documentUuid": "919a3b74436c8237",
+    "documentType": "pcb",
+    "tabId": "919a3b74436c8237@8b3bd6dc7ff377a2d075840ca23a2a79cc5105881559947e03d1bd60e3a7401d",
+    "pageVisibility": "hidden"
+  },
+  "mutationContextAvailable": true,
+  "seq": 153,
+  "seqAbandoned": 0
+}

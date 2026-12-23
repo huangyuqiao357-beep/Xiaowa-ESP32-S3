@@ -1,0 +1,280 @@
+{
+  "id": "req_357",
+  "ok": true,
+  "result": {
+    "passed": true,
+    "nativePassed": true,
+    "strict": false,
+    "fatal": 0,
+    "summary": {
+      "fatal": 0,
+      "error": 0,
+      "warn": 16,
+      "info": 0,
+      "unknown": 0,
+      "total": 16
+    },
+    "violations": [
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "SHOWDANDLING",
+        "raw": {
+          "primitives": [
+            {
+              "name": "$2N13",
+              "primitiveId": "3e79a11547427b95",
+              "sheet": "a5c8a075cac58d6b"
+            }
+          ],
+          "rule": "SHOWDANDLING",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "SHOWDANDLING",
+        "raw": {
+          "primitives": [
+            {
+              "name": "$2N42",
+              "primitiveId": "4118a1d26d88ec33",
+              "sheet": "a5c8a075cac58d6b"
+            }
+          ],
+          "rule": "SHOWDANDLING",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "SHOWDANDLING",
+        "raw": {
+          "primitives": [
+            {
+              "name": "$2N41",
+              "primitiveId": "b1abeace1bb85ca7",
+              "sheet": "a5c8a075cac58d6b"
+            }
+          ],
+          "rule": "SHOWDANDLING",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "SHOWDANDLING",
+        "raw": {
+          "primitives": [
+            {
+              "name": "$2N35",
+              "primitiveId": "666bcbfc87b9ed0a",
+              "sheet": "a5c8a075cac58d6b"
+            }
+          ],
+          "rule": "SHOWDANDLING",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "SHOWDANDLING",
+        "raw": {
+          "primitives": [
+            {
+              "name": "$2N34",
+              "primitiveId": "d1d31b6c9bffb8c0",
+              "sheet": "a5c8a075cac58d6b"
+            }
+          ],
+          "rule": "SHOWDANDLING",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "SHOWDANDLING",
+        "raw": {
+          "primitives": [
+            {
+              "name": "$2N33",
+              "primitiveId": "560c9cb7f34933d6",
+              "sheet": "a5c8a075cac58d6b"
+            }
+          ],
+          "rule": "SHOWDANDLING",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "SHOWDANDLING",
+        "raw": {
+          "primitives": [
+            {
+              "name": "$2N31",
+              "primitiveId": "ca11f25f143a7330",
+              "sheet": "a5c8a075cac58d6b"
+            }
+          ],
+          "rule": "SHOWDANDLING",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "SHOWDANDLING",
+        "raw": {
+          "primitives": [
+            {
+              "name": "$2N29",
+              "primitiveId": "67944f022d54dd25",
+              "sheet": "a5c8a075cac58d6b"
+            }
+          ],
+          "rule": "SHOWDANDLING",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "SHOWDANDLING",
+        "raw": {
+          "primitives": [
+            {
+              "name": "$2N28",
+              "primitiveId": "d6f4328cca562de9",
+              "sheet": "a5c8a075cac58d6b"
+            }
+          ],
+          "rule": "SHOWDANDLING",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "SHOWDANDLING",
+        "raw": {
+          "primitives": [
+            {
+              "name": "$2N24",
+              "primitiveId": "42df3c7648aacf00",
+              "sheet": "a5c8a075cac58d6b"
+            }
+          ],
+          "rule": "SHOWDANDLING",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "SHOWDANDLING",
+        "raw": {
+          "primitives": [
+            {
+              "name": "$2N25",
+              "primitiveId": "75d6047e444ddf8c",
+              "sheet": "a5c8a075cac58d6b"
+            }
+          ],
+          "rule": "SHOWDANDLING",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "SHOWDANDLING",
+        "raw": {
+          "primitives": [
+            {
+              "name": "$2N37",
+              "primitiveId": "f588a095403b4728",
+              "sheet": "a5c8a075cac58d6b"
+            }
+          ],
+          "rule": "SHOWDANDLING",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "SHOWDANDLING",
+        "raw": {
+          "primitives": [
+            {
+              "name": "$2N14",
+              "primitiveId": "a157709e6d407b4d",
+              "sheet": "a5c8a075cac58d6b"
+            }
+          ],
+          "rule": "SHOWDANDLING",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "SHOWDANDLING",
+        "raw": {
+          "primitives": [
+            {
+              "name": "$2N36",
+              "primitiveId": "8e9919629e7a68a2",
+              "sheet": "a5c8a075cac58d6b"
+            }
+          ],
+          "rule": "SHOWDANDLING",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "SHOWDANDLING",
+        "raw": {
+          "primitives": [
+            {
+              "name": "$2N38",
+              "primitiveId": "34b95a1ba46ea480",
+              "sheet": "a5c8a075cac58d6b"
+            }
+          ],
+          "rule": "SHOWDANDLING",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "SHOWDANDLING",
+        "raw": {
+          "primitives": [
+            {
+              "name": "$2N3",
+              "primitiveId": "7227d3d21b66e458",
+              "sheet": "a5c8a075cac58d6b"
+            }
+          ],
+          "rule": "SHOWDANDLING",
+          "type": "warn"
+        }
+      }
+    ],
+    "countsAvailable": true,
+    "detailsAvailable": true
+  },
+  "type": "response",
+  "version": "v1"
+}
