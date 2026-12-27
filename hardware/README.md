@@ -4,6 +4,8 @@
 
 ## 原理图
 
+绘图人：黄玉桥
+
 [主控与屏幕](schematic/01_MainController_Display.webp) · [音频](schematic/02_Audio_Interfaces.webp) · [电机驱动](schematic/03_Motor_Drivers.webp) · [电源](schematic/04_Power.webp) · [按键](schematic/05_Buttons.webp)
 
 ## 装配
@@ -26,6 +28,6 @@
 
 ## 检查记录
 
-[逐针表](Pinout.csv) 中 142 个针脚的原理图与 PCB 网络逐项一致。原工程 [DRC](DRC.json) 记录为 0 违规，[ERC](ERC.json) 为 0 错误、16 条悬空警告（SHOWDANDLING）。投板前请在 EDA 中逐条复核警告和模块朝向。[Gerber](Gerber-R4.4.zip) 与工程的 SHA-256 均已对照原验收记录。本次未重新打板或验证实物版本。
+[逐针表](Pinout.csv) 中 142 个针脚的原理图与 PCB 网络逐项一致。原工程 [DRC](DRC.json) 记录为 0 违规，[ERC](ERC.json) 为 0 错误、16 条悬空警告（SHOWDANDLING）。投板前请在 EDA 中逐条复核警告和模块朝向。[Gerber](Gerber-R4.4.zip) 的 SHA-256 已对照原验收记录。工程已更新绘图人署名，电路连接与 PCB 数据保持不变。本次未重新打板或验证实物版本。
 
 ![PCB 顶视图](PCB.svg)
